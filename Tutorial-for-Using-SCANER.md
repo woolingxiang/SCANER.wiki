@@ -4,8 +4,9 @@ SCANER represents a novel marker-free approach for the identification of maligna
 
 ### Installing the SCANER library
 ```{r}
-install.packages("devtools")
+install.packages('devtools')
 devtools::install_github('woolingxiang/SCANER')
+install.packages('ComplexHeatmap')
 ```
 
 ### Sample dataset: Download
