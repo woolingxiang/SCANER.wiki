@@ -1,4 +1,4 @@
-## Tutorial SCANER; Dataset: SmartSeq2 scRNA seq of HNSCC
+## Introduction
 
 SCANER represents a novel marker-free approach for the identification of malignant cells within the tumor ecosystem. This method capitalizes on the substantial gene expression variations caused by genomic instability and integrates genes across the entire genome to mitigate the noise introduced by stochastic dropout events at the single-cell resolution. It demonstrates an ability to detect copy number variations (CNVs) in malignant cells with high consistency against whole exome sequencing (WES) results.
 
