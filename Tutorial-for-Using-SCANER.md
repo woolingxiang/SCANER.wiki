@@ -218,3 +218,5 @@ DimPlot(scRNA, reduction = 'tsne', group.by = 'putativeTumor2', pt.size = 1) +
 ```{r}
 CNVPlot(scaner.rs = scaner, putativeTumor=2, genomeSizeFile='hg19', seed = 12345, outPDF='./scanerCNV.pdf')
 ```
+
+![158031722238770_ pic_hd](https://github.com/user-attachments/assets/39d3ea46-aaa9-4eae-8860-fc39e23f2093)
